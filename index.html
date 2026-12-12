@@ -79,7 +79,7 @@ const app=document.getElementById('app');
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const words=p=>p.body.join('').length;
 document.getElementById('stats').innerHTML=POSTS.length+' 篇文章 · '+[...new Set(POSTS.flatMap(p=>p.tags))].length+' 个标签<br>自 2023 年 3 月起';
-function meta(p){return `<div class="meta"><span>写于 ${p.date.replace(/-/g,' 年 ').replace(' ',' 日 ')} 分</span><span class="cat">${p.cat}</span>${p.tags.map(t=>`<a class="tag" href="#/tag/${encodeURIComponent(t)}">#${t}</a>`).join('')}<span>约 ${words(p)} 字</span></div>`}
+function meta(p){return `<div class="meta"><span>写于 ${p.date.slice(0,4)} 年 ${+p.date.slice(5,7)} 月 ${+p.date.slice(8,10)} 日 ${p.date.slice(11)}</span><span class="cat">${p.cat}</span>${p.tags.map(t=>`<a class="tag" href="#/tag/${encodeURIComponent(t)}">#${t}</a>`).join('')}<span>约 ${words(p)} 字</span></div>`}
 function footer(){return `<footer>© 2026 Claire · <a href="#/">blog.saltedyuzu.cv</a> · 由 GitHub Pages 驱动<br><a href="feed.xml">RSS 订阅</a> · <a href="mailto:saltedyuzu@muse.ai">写信给我</a></footer>`}
 function listView(list,title){
   app.innerHTML=`<p class="kicker">${title}</p>`+list.map((p,i)=>`
