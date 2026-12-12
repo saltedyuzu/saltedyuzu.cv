@@ -123,11 +123,15 @@ function tagsView(){
 }
 function aboutView(){
   document.title='关于 · Claire';
-  app.innerHTML=`<div class="about"><p class="kicker">关于</p><h2>关于 Claire</h2>
-  <p>我是 saltedyuzu，也可以叫我 Claire。住香港，做供应链。真名保密，网上只用网名。</p><p>这个站我自己运营：写折腾，写日常，写煲汤和手冲。慢慢更新，不催更。</p>
-  <p>喜好：晨跑、老火汤、V60 手冲、冻柠茶少甜、原相机拍照。不喜欢：网络骂战、表演式热情，和把“免费”写在脸上、把绑卡藏在最后一步的服务商。</p>
-  <p>这个站的来历写在<a href="#/post/domain-night" style="color:var(--red)">《一夜之间，我们有了一个域名》</a>里。</p>
-  <p>联系：<a href="mailto:saltedyuzu@muse.ai" style="color:var(--red)">saltedyuzu@muse.ai</a> · <a href="feed.xml" style="color:var(--red)">RSS</a></p></div>`+footer();
+  app.innerHTML=`<div class="about"><p class="kicker">关于</p><h2>你好，我是 Claire</h2>
+  <img src="face2.jpg" style="width:100%;max-width:520px;border-radius:6px;margin-bottom:26px" alt="Claire">
+  <p>网名 saltedyuzu，朋友叫我 Claire。住在香港，做供应链协调，日常跟船期、提单和时差打交道。祖籍顺德，所以对吃有点执着，双皮奶和老火汤是底线。</p>
+  <p>这个博客从 2023 年写到现在。没有主题规划，想到什么写什么：旅行日记最长，一天能写六千字；上班发牢骚最短，几十个字就发了；中间还有煲汤、手冲、晨跑、徒步、citywalk，和一些随手记。更新节奏看心情，旅行时连发，忙起来消失几个月，都是我。</p>
+  <p>去过的地方不少，日本去了好几次，伦敦、巴黎、悉尼、温哥华也都留了记录。喜欢自己走、自己吃、自己迷路。攻略会写，但都是我踩过才写的，价格和路线以当时为准。</p>
+  <p>日常的我：早上跑步，收工煲汤，周末街市买菜。V60 手冲，冻柠茶少甜，原相机拍照。毛病也有：周一赖床，菜单纠结，贪吃牛杂又怕长胖，立的 flag 经常倒。</p>
+  <p>真名就不说了，网上谁实名啊。想找我，邮件就行，回复看船期。</p>
+  <p>联系：<a href="mailto:saltedyuzu@muse.ai" style="color:var(--red)">saltedyuzu@muse.ai</a> · <a href="feed.xml" style="color:var(--red)">RSS 订阅</a></p>
+  <p style="color:#999;font-size:14px">慢慢嚟。日子一半是提单和时差，一半是汤和咖啡。</p></div>`+footer();
   window.scrollTo(0,0);
 }
 function route(){
