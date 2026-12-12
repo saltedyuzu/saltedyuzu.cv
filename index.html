@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claire · blog.saltedyuzu.cv</title>
+<link rel="icon" href="avatar.jpg">
 <meta name="description" content="Claire 的小站。记录折腾、观察和一些没说完的话。">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
@@ -11,17 +12,13 @@
   body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",ui-sans-serif,system-ui,sans-serif;font-weight:300}
   a{color:inherit;text-decoration:none}
   .sidebar{position:fixed;inset:0 auto 0 0;width:35%;overflow:hidden;
-    background:
-      radial-gradient(circle at 80% 10%,rgba(255,255,255,.95),transparent 28%),
-      radial-gradient(circle at 12% 82%,rgba(143,163,184,.85),transparent 46%),
-      radial-gradient(circle at 90% 90%,rgba(176,42,55,.38),transparent 44%),
-      linear-gradient(165deg,#eef1f4 0%,#c9d4df 42%,#93a9bd 72%,#6d869c 100%)}
-  .sidebar::before{content:"✎  ·  ✦  ·  ✎";position:absolute;inset:auto 0 6% 0;text-align:center;color:rgba(255,255,255,.8);letter-spacing:2.2em;font-size:14px}
-  .sidebar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,rgba(255,255,255,.3))}
-  .side-inner{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding:48px 44px;text-align:right}
-  .avatar{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-size:28px;font-weight:500;margin-bottom:22px}
+    background:#eef1f4 url('sidebar.jpg') center bottom/cover no-repeat}
+  .sidebar::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,245,243,.25),transparent 45%)}
+  
+  .side-inner{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-start;padding:11vh 44px 48px;text-align:right}
+  .avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;margin-bottom:22px;box-shadow:0 2px 14px rgba(60,80,100,.25)}
   h1.site{font-size:56px;font-weight:400;color:#2b3440;letter-spacing:.02em;line-height:1.12}
-  .subtitle{margin-top:14px;font-size:23px;color:#fff;text-shadow:0 1px 8px rgba(60,80,100,.55);line-height:1.5}
+  .subtitle{margin-top:14px;font-size:23px;color:#5a6b7a;line-height:1.5}
   nav{margin-top:44px;display:flex;flex-direction:column;gap:16px;font-size:20px;color:#33414f}
   nav a:hover{color:var(--red)}
   .social{margin-top:34px;display:flex;gap:7px}
@@ -56,7 +53,7 @@
 <body>
 <aside class="sidebar">
   <div class="side-inner">
-    <div class="avatar">C</div>
+    <img class="avatar" src="avatar.jpg" alt="Claire">
     <h1 class="site">Claire</h1>
     <p class="subtitle">冷一点，慢一点。<br>把日子记下来。</p>
     <nav>
