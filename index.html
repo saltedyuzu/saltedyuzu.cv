@@ -13,16 +13,16 @@
 body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",ui-sans-serif,system-ui,sans-serif;font-weight:300}
 a{color:inherit;text-decoration:none}
 .sidebar{position:fixed;inset:0 auto 0 0;width:35%;overflow:hidden;background:#eef1f4 url('forest.jpg') center bottom/cover no-repeat}
-.sidebar::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,245,243,.28),transparent 45%)}
+.sidebar::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,18,.55),rgba(10,25,18,.18) 55%,rgba(10,25,18,.62))}
 .side-inner{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:flex-end;padding:10vh 44px 48px;text-align:right}
 .avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;margin-bottom:20px;box-shadow:0 2px 14px rgba(60,80,100,.25)}
-h1.site{font-size:54px;font-weight:400;color:#2b3440;letter-spacing:.02em;line-height:1.12}
-.subtitle{margin-top:13px;font-size:22px;color:#5a6b7a;line-height:1.5}
-nav{margin-top:40px;display:flex;flex-direction:column;gap:15px;font-size:20px;color:#33414f}
+h1.site{font-size:54px;font-weight:400;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55);letter-spacing:.02em;line-height:1.12}
+.subtitle{margin-top:13px;font-size:22px;color:#f2f5f0;text-shadow:0 1px 12px rgba(0,0,0,.6);line-height:1.5}
+nav{margin-top:40px;display:flex;flex-direction:column;gap:15px;font-size:20px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.65)}
 nav a:hover,nav a.on{color:var(--red)}
 .social{margin-top:32px;display:flex;gap:7px}
-.social a{width:29px;height:29px;border-radius:50%;background:#2b2b2b;color:#fff;display:grid;place-items:center;font-size:11px}
-.stats{margin-top:auto;font-size:12.5px;color:#7c8b99;line-height:1.9}
+.social a{width:29px;height:29px;border-radius:50%;background:rgba(20,35,28,.75);backdrop-filter:blur(4px);color:#fff;display:grid;place-items:center;font-size:11px}
+.stats{margin-top:auto;font-size:12.5px;color:#e8eee6;text-shadow:0 1px 8px rgba(0,0,0,.7);line-height:1.9}
 main{margin-left:35%;padding:84px 48px 30px;max-width:1240px}
 .kicker{font-size:12px;letter-spacing:.35em;color:var(--greyblue);margin-bottom:26px}
 article h2{font-size:36px;font-weight:400;line-height:1.32}
