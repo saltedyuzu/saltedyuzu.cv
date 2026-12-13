@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claire · blog.saltedyuzu.cv</title>
+<title>Claire · saltedyuzu.github.io/saltedyuzu.cv</title>
 <meta name="description" content="Claire（saltedyuzu）的博客，在香港。旅行日记、煲汤、手冲、晨跑和上班牢骚，自 2023 年慢慢写。">
-<link rel="canonical" href="https://blog.saltedyuzu.cv/">
+<link rel="canonical" href="https://saltedyuzu.github.io/saltedyuzu.cv/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claire">
 <meta property="og:title" content="Claire · saltedyuzu">
 <meta property="og:description" content="在香港。旅行日记、煲汤、手冲、晨跑，慢慢嚟。">
-<meta property="og:url" content="https://blog.saltedyuzu.cv/">
-<meta property="og:image" content="https://blog.saltedyuzu.cv/forest.jpg">
+<meta property="og:url" content="https://saltedyuzu.github.io/saltedyuzu.cv/">
+<meta property="og:image" content="https://saltedyuzu.github.io/saltedyuzu.cv/forest.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claire · saltedyuzu">
 <meta name="twitter:description" content="在香港。旅行日记、煲汤、手冲、晨跑，慢慢嚟。">
-<meta name="twitter:image" content="https://blog.saltedyuzu.cv/forest.jpg">
+<meta name="twitter:image" content="https://saltedyuzu.github.io/saltedyuzu.cv/forest.jpg">
 <meta name="theme-color" content="#1e3329">
 <link rel="icon" href="face2.jpg">
 <link rel="alternate" type="application/rss+xml" title="Claire RSS" href="feed.xml">
@@ -111,7 +111,7 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const words=p=>p.body.join('').length;
 document.getElementById('stats').innerHTML=POSTS.length+' 篇文章 · '+[...new Set(POSTS.flatMap(p=>p.tags))].length+' 个标签<br>自 2023 年 3 月起';
 function meta(p){return `<div class="meta"><span>写于 ${p.date.slice(0,4)} 年 ${+p.date.slice(5,7)} 月 ${+p.date.slice(8,10)} 日 ${p.date.slice(11)}</span><span class="cat">${p.cat}</span>${p.tags.map(t=>`<a class="tag" href="#/tag/${encodeURIComponent(t)}">#${t}</a>`).join('')}<span>约 ${words(p)} 字</span></div>`}
-function footer(){return `<footer>© 2023–2026 Claire · <a href="#/">blog.saltedyuzu.cv</a> · 自 2023 年 3 月起，慢慢写<br><a href="feed.xml">RSS 订阅</a> · <a href="mailto:saltedyuzu@muse.ai">写信给我</a></footer>`}
+function footer(){return `<footer>© 2023–2026 Claire · <a href="#/">saltedyuzu.github.io/saltedyuzu.cv</a> · 自 2023 年 3 月起，慢慢写<br><a href="feed.xml">RSS 订阅</a> · <a href="mailto:saltedyuzu@muse.ai">写信给我</a></footer>`}
 let shown=12;
 function listView(list,title){
   shown=12;
@@ -184,7 +184,7 @@ function route(){
   else if(h==='#/tags'){mark('tags');tagsView();}
   else if(h.startsWith('#/tag/')){mark('tags');const t=decodeURIComponent(h.slice(6));document.title='#'+t+' · Claire';listView(POSTS.filter(p=>p.tags.includes(t)),'标签 · '+t);}
   else if(h==='#/about'){mark('about');aboutView();}
-  else{mark('home');document.title='Claire · blog.saltedyuzu.cv';listView(POSTS,'最新文章');}
+  else{mark('home');document.title='Claire · saltedyuzu.github.io/saltedyuzu.cv';listView(POSTS,'最新文章');}
 }
 addEventListener('scroll',()=>{
   const bar=document.getElementById('progress'),top=document.getElementById('totop');
